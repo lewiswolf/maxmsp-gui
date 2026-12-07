@@ -4,7 +4,7 @@
 
 > React component library for a stylised Max GUI.
 
-[![NPM](https://img.shields.io/npm/v/maxmsp-gui.svg)](https://www.npmjs.com/package/maxmsp-gui) [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
+[![NPM](https://img.shields.io/npm/v/maxmsp-gui.svg)](https://www.npmjs.com/package/maxmsp-gui)
 
 ### [Demo](https://lewiswolf.github.io/maxmsp-gui/)
 
