@@ -27,7 +27,7 @@ $white: rgb(247 247 247);
 }
 
 @mixin focus() {
-	&:focus {
+	&:focus-visible {
 		outline: rgb(180 180 180) solid 3px;
 		z-index: 10;
 	}

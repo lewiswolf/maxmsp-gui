@@ -58,17 +58,12 @@
 
 		@include utils.focus;
 
-		> div {
+		> svg {
 			height: inherit;
 			width: inherit;
 			outline: 0;
-
-			svg {
-				height: inherit;
-				width: inherit;
-				pointer-events: none;
-				fill: utils.$accent;
-			}
+			pointer-events: none;
+			fill: utils.$accent;
 		}
 
 		&[data-state='mousedown'] {
@@ -78,7 +73,7 @@
 		&[aria-disabled='true'] {
 			background: utils.$background;
 
-			svg {
+			> svg {
 				fill: utils.$foreground;
 			}
 		}

@@ -94,12 +94,10 @@ const PlaybarToggle: FC<{
 			role='switch'
 			tabIndex={0}
 		>
-			<div tabIndex={-1}>
-				{createElement(!inactive && playing ? PauseButtonSVG : PlayButtonSVG, {
-					role: 'img',
-					tabIndex: -1,
-				})}
-			</div>
+			{createElement(!inactive && playing ? PauseButtonSVG : PlayButtonSVG, {
+				role: 'img',
+				tabIndex: -1,
+			})}
 		</div>
 	)
 }
