@@ -156,24 +156,22 @@ const Slider: FC<{
 			role='slider'
 			tabIndex={0}
 		>
-			<div tabIndex={-1}>
-				<input
-					aria-label={ariaLabel}
-					aria-orientation='horizontal'
-					aria-valuemax={fidelity}
-					aria-valuemin={0}
-					aria-valuenow={position}
-					max={fidelity}
-					min={0}
-					onChange={_onChange}
-					onPointerUp={_onPointerUp}
-					onTouchMove={_onTouchMove}
-					style={{ background, width }}
-					tabIndex={-1}
-					type='range'
-					value={position}
-				/>
-			</div>
+			<input
+				aria-label={ariaLabel}
+				aria-orientation='horizontal'
+				aria-valuemax={fidelity}
+				aria-valuemin={0}
+				aria-valuenow={position}
+				max={fidelity}
+				min={0}
+				onChange={_onChange}
+				onPointerUp={_onPointerUp}
+				onTouchMove={_onTouchMove}
+				style={{ background, width }}
+				tabIndex={-1}
+				type='range'
+				value={position}
+			/>
 		</div>
 	)
 }

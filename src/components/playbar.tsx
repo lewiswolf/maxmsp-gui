@@ -219,26 +219,24 @@ const PlaybarSlider: FC<{
 				role='slider'
 				tabIndex={0}
 			>
-				<div tabIndex={-1}>
-					<input
-						aria-disabled={inactive}
-						aria-label={`${ariaLabel}: slider`}
-						aria-orientation='horizontal'
-						aria-valuemax={fidelity}
-						aria-valuemin={0}
-						aria-valuenow={position}
-						max={fidelity}
-						min='0'
-						onChange={_onChange}
-						onPointerCancel={_onPointerCancel}
-						onPointerDown={_onPointerDown}
-						onPointerUp={_onPointerUp}
-						onTouchMove={_onTouchMove}
-						tabIndex={-1}
-						type='range'
-						value={position}
-					/>
-				</div>
+				<input
+					aria-disabled={inactive}
+					aria-label={`${ariaLabel}: slider`}
+					aria-orientation='horizontal'
+					aria-valuemax={fidelity}
+					aria-valuemin={0}
+					aria-valuenow={position}
+					max={fidelity}
+					min='0'
+					onChange={_onChange}
+					onPointerCancel={_onPointerCancel}
+					onPointerDown={_onPointerDown}
+					onPointerUp={_onPointerUp}
+					onTouchMove={_onTouchMove}
+					tabIndex={-1}
+					type='range'
+					value={position}
+				/>
 			</div>
 			<PlaySliderSVG
 				role='img'
