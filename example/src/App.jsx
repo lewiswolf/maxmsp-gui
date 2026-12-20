@@ -33,7 +33,7 @@ export default function App() {
 	// render page
 	return (
 		<>
-			{!iframe && <h2>React component library for a stylised Max GUI</h2>}
+			{!iframe && <h1>React component library for a stylised Max GUI</h1>}
 			<MaxMSP.Bang />
 			<MaxMSP.Ezdac />
 			<MaxMSP.Message text='text' />

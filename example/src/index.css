@@ -20,9 +20,10 @@ main {
 	padding-block-end: 48px;
 }
 
-h2 {
+h1 {
 	font-family: inherit;
 	padding: 0 5px;
+	font-size: x-large;
 	text-align: center;
 	user-select: none;
 	-webkit-user-select: none;
