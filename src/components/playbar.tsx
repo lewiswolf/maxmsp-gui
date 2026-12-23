@@ -191,7 +191,7 @@ const PlaybarSlider: FC<{
 			changeSlider(
 				Math.max(
 					Math.min(
-						Math.round((e.targetTouches[0].clientX - (rect.x + 5)) / ((rect.width - 10) / fidelity)),
+						Math.round(((e.targetTouches[0].clientX - rect.x - 5) * fidelity) / (rect.width - 10)),
 						fidelity,
 					),
 					0,

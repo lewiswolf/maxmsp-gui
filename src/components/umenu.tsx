@@ -91,9 +91,6 @@ const Umenu: FC<{
 		const customBlur = (e: MouseEvent): void => {
 			if (self.current) {
 				const umenuDim = self.current.getBoundingClientRect()
-				const dropdownDim = self.current
-					.querySelector<HTMLElement>(':scope > :nth-child(2)')
-					?.getBoundingClientRect()
 				if (
 					e.clientX > umenuDim.left &&
 					e.clientX < umenuDim.right &&
@@ -102,6 +99,9 @@ const Umenu: FC<{
 				) {
 					return
 				}
+				const dropdownDim = self.current
+					.querySelector<HTMLElement>(':scope > :nth-child(2)')
+					?.getBoundingClientRect()
 				if (dropdownDim && dropdownVisible) {
 					if (
 						e.clientX > dropdownDim.left &&

@@ -8,11 +8,11 @@
 		"node": ">=20"
 	},
 	"dependencies": {
-		"@vitejs/plugin-react": "^6.3.1",
+		"@vitejs/plugin-react": "^6.4.0",
 		"maxmsp-gui": "workspace:*",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1",
-		"vite": "^8.4.4",
+		"vite": "^8.4.5",
 		"vite-plugin-compression2": "^2.5.4"
 	},
 	"scripts": {
