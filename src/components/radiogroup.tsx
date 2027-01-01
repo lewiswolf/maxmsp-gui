@@ -5,7 +5,6 @@
 // dependencies
 import {
 	type FC,
-	type JSX,
 	type KeyboardEvent as ReactKeyboardEvent,
 	type PointerEvent as ReactPointerEvent,
 	useEffect,
@@ -57,7 +56,7 @@ const RadioGroup: FC<{
 
 	return (
 		<div aria-label={ariaLabel} className={style.radiogroup} ref={self} role='radiogroup'>
-			{items.map((item: string, i: number): JSX.Element => {
+			{items.map((item, i) => {
 				const _i = i + 1
 				return (
 					<div

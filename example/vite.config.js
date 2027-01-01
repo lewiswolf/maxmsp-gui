@@ -20,7 +20,7 @@ export default defineConfig({
 	plugins: [
 		compression({
 			algorithms: ['gzip'],
-			include: /\.(?:js|map|mjs|json|css|svg)$/iu,
+			include: /\.(?:css|html|js|json)$/iu,
 		}),
 		react(),
 	],

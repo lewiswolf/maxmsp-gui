@@ -37,7 +37,7 @@ const Umenu: FC<{
 	// which toggle is pressed - state and prop
 	const [index_pressed, setIndexPressed] = useState<number>(setValue < items.length && setValue >= 0 ? setValue : 0)
 	useEffect((): void => {
-		setIndexPressed((i) => (setValue < items.length && setValue >= 0 ? setValue : i))
+		setIndexPressed((i) => (setValue >= 0 && setValue < items.length ? setValue : i))
 	}, [items, setValue])
 	// is the dropdown displayed
 	const [dropdownVisible, setDropdownVisible] = useState<boolean>(false)
